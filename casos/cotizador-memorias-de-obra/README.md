@@ -1,6 +1,6 @@
 # Cotizador automático de memorias de obra
 
-> Proyecto real para una agencia comercial del sector de la madera (puertas y armarios de fabricantes del Grupo Unidoors).
+> Herramienta interna que he construido para mi propia actividad como agente comercial: represento a fabricantes de puertas y armarios (Grupo Unidoors) y preparo las ofertas que piden constructoras e instaladores.
 > Sin tarifas, catálogos ni datos de clientes: este caso explica el proceso y la solución.
 
 ## El problema
@@ -23,17 +23,17 @@ flowchart LR
   PDF --> OP
 ```
 
-1. **Entrada**: el comercial etiqueta el email en Gmail y n8n lo recoge.
+1. **Entrada**: etiqueto el email en Gmail y n8n lo recoge.
 2. **Extracción con IA**: agentes de Claude leen la memoria y devuelven cada partida como datos estructurados (tipo de puerta, medidas, acabados, herrajes, unidades), con un esquema JSON validado.
-3. **Reglas de negocio**: lo que la memoria no dice se completa con las reglas de la casa (por ejemplo, cuántos pernios lleva una hoja según su grosor y su ancho, o qué ancho de cerco va con cada tabique). Cada supuesto queda anotado en un apartado «He interpretado» para que el comercial lo vea.
-4. **Dudas, no inventos**: si falta un dato que cambia el precio, el sistema pregunta al comercial por email en lugar de suponer. Es el punto de revisión humana del proceso.
+3. **Reglas de negocio**: lo que la memoria no dice se completa con las reglas de la casa (por ejemplo, cuántos pernios lleva una hoja según su grosor y su ancho, o qué ancho de cerco va con cada tabique). Cada supuesto queda anotado en un apartado «He interpretado» para que lo revise.
+4. **Dudas, no inventos**: si falta un dato que cambia el precio, el sistema me pregunta por email en lugar de suponer. Es el punto de revisión humana del proceso.
 5. **Cálculo en Excel, no en la IA**: los datos se escriben en las hojas de entrada de una plantilla; el precio lo calculan **fórmulas nativas de Excel** sobre las tarifas del fabricante. La IA nunca pone precios.
 6. **Oferta**: un servicio con LibreOffice sin interfaz en Docker recalcula la plantilla y genera la oferta en PDF y en Excel para el cliente, con las opciones de precio aparte en su propio bloque.
 
 ## Resultado
 
 - **De 45 a 5 minutos por oferta (−89 %)**, sin errores de transcripción.
-- El comercial pasa de transcribir a **revisar**: comprueba los supuestos, contesta las dudas y envía.
+- Paso de transcribir a **revisar**: compruebo los supuestos, contesto las dudas y envío la oferta.
 
 ## Decisiones técnicas
 

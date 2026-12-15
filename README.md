@@ -9,8 +9,8 @@ Este repositorio reúne **casos reales** explicados sin datos de clientes ni sec
 | Caso | Resultado | Tecnología |
 |---|---|---|
 | [enkoria Events y Hotels](casos/enkoria/README.md) | Asistente por WhatsApp en producción con su primer cliente; coste medido de unos 12 céntimos por visitante | n8n · PostgreSQL + pgvector · Gemini · WhatsApp Cloud API · MCP · ESP32-S3 |
-| [Cotizador de memorias de obra](casos/cotizador-memorias-de-obra/README.md) | De 45 a 5 minutos por oferta (−89 %) | n8n · Claude · Excel · LibreOffice |
-| [Trabajo final de máster](casos/tfm-presupuestacion-autobuses/README.md) | Presupuestación automatizada de extremo a extremo | n8n · Claude · UiPath · Airtable |
+| [Cotizador de memorias de obra](casos/cotizador-memorias-de-obra/README.md) | Herramienta interna para mi agencia comercial: de 45 a 5 minutos por oferta (−89 %) | n8n · Claude · Excel · LibreOffice |
+| [Trabajo final de máster](casos/tfm-presupuestacion-autobuses/README.md) | Presupuestación de extremo a extremo, con Natalia Grech: −75 % de carga de trabajo y respuesta en minutos | n8n · Claude · Airtable · Google Maps |
 
 ## Demos
 

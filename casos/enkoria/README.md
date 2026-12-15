@@ -90,7 +90,7 @@ flowchart LR
 - **Actualizaciones remotas del firmware (OTA)** con vuelta atrás automática si la nueva versión falla.
 - **Privacidad desde el diseño**: los datos de la estancia se purgan al hacer la salida, auditorías de ciberseguridad y RGPD, y separación estricta entre hoteles.
 - **Integración con PMS** mediante una API canónica propia, independiente del fabricante del PMS.
-- **Piloto** en un hotel de Cambrils.
+- **Piloto** en el hotel El Camí de Cambrils.
 
 ---
 
