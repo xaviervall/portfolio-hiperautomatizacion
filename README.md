@@ -1,13 +1,21 @@
-# Xavier Vall · Hiperautomatización y Agentes de IA
+# Xavier Vall · Hiperautomatización y agentes de IA
 
-> Borrador en preparación. El contenido se publicará cuando esté revisado.
+Fundador de **[IA4Pymes](https://ia4pymes.com)**. Automatizo procesos de pymes y empresas medianas con agentes de IA, n8n y RPA, partiendo de cómo trabaja de verdad cada empresa.
 
-Fundador de **IA4Pymes**. Automatizo procesos de pymes y empresas medianas con agentes de IA, n8n y RPA.
+Este repositorio reúne **casos reales** explicados sin datos de clientes ni secretos: el problema, la arquitectura, las decisiones técnicas y los resultados.
 
-## Casos (sin datos de clientes)
+## Casos
 
-_Pendiente._
+| Caso | Resultado | Tecnología |
+|---|---|---|
+| [enkoria Events y Hotels](casos/enkoria/README.md) | Asistente por WhatsApp en producción con su primer cliente; coste medido de unos 12 céntimos por visitante | n8n · PostgreSQL + pgvector · Gemini · WhatsApp Cloud API · MCP · ESP32-S3 |
+| [Cotizador de memorias de obra](casos/cotizador-memorias-de-obra/README.md) | De 45 a 5 minutos por oferta (−89 %) | n8n · Claude · Excel · LibreOffice |
+| [Trabajo final de máster](casos/tfm-presupuestacion-autobuses/README.md) | Presupuestación automatizada de extremo a extremo | n8n · Claude · UiPath · Airtable |
 
-## Demos reproducibles
+## Demos
 
-_Pendiente._
+_Próximamente: demos reproducibles con datos ficticios._
+
+## Contacto
+
+[LinkedIn](https://www.linkedin.com/in/xaviervall) · [ia4pymes.com](https://ia4pymes.com) · info@enkoria.com
